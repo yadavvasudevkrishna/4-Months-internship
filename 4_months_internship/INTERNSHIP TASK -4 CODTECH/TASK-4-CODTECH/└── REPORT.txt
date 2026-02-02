@@ -1,0 +1,70 @@
+INTERNSHIP TASK – 4
+CODTECH
+CODE REFACTORING AND PERFORMANCE OPTIMIZATION
+
+--------------------------------------------
+
+PROJECT TITLE:
+Code Refactoring and Performance Optimization of a JavaScript To-Do Application
+
+--------------------------------------------
+
+OBJECTIVE:
+The objective of this task is to take an open-source JavaScript project and refactor
+its code to improve readability, maintainability, and performance without changing
+its core functionality.
+
+--------------------------------------------
+
+PROJECT DESCRIPTION:
+The selected project is a simple JavaScript-based To-Do List application.
+The original code allowed users to add and delete tasks but suffered from
+poor readability, inefficient DOM manipulation, and outdated JavaScript practices.
+
+--------------------------------------------
+
+ISSUES IN ORIGINAL CODE:
+1. Use of 'var' instead of modern 'let' and 'const'
+2. Repeated DOM manipulation inside loops
+3. Poor variable and function naming
+4. Lack of modular structure
+5. Reduced performance due to unnecessary re-rendering
+
+--------------------------------------------
+
+REFACTORING CHANGES MADE:
+1. Replaced 'var' with 'const' and arrow functions
+2. Optimized DOM updates by rendering HTML in a single operation
+3. Used Array.map() for cleaner and faster rendering
+4. Improved function and variable naming for better readability
+5. Removed redundant operations to enhance performance
+
+--------------------------------------------
+
+PERFORMANCE IMPACT:
+- Reduced number of DOM updates significantly
+- Faster rendering of task list
+- Improved responsiveness of the application
+- Cleaner and more maintainable codebase
+- Better scalability for future enhancements
+
+--------------------------------------------
+
+TOOLS & TECHNOLOGIES USED:
+- HTML
+- JavaScript (ES6)
+- Browser DOM API
+
+--------------------------------------------
+
+CONCLUSION:
+The refactoring process successfully improved the code quality and performance
+of the application. The optimized version is more readable, efficient, and
+maintainable while delivering the same functionality as the original code.
+
+--------------------------------------------
+
+TASK STATUS:
+COMPLETED SUCCESSFULLY
+
+--------------------------------------------
